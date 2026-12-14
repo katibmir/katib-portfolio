@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Katib Website</title>
+</head>
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <h2>My Name is Katib</h2>
+
+    <p>I am a Graphic Designer and Web Developer.</p>
+
+    <p>Welcome to my personal website!</p>
+
+</body>
+</html><p>I am a Graphic Designer.</p><h2>About Me</h2>
+
+<p>My Name is Katib Shaukat.</p>
+
+<p>I am a Graphic Designer and Web Developer.</p>
+
+<p>I create modern logos, banners and professional websites.</p>
+
+<h2>Contact Information</h2>
+
+<p>Phone: 03556464214</p>
+
+<p>Email: mrkatibshukat@gmail.com</p><a href="https://wa.me/923556464214" target="_blank">
+    <button>Contact Me on WhatsApp</button>
+</a>
